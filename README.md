@@ -1,13 +1,29 @@
 # Kacper Bernecki
 
-Full-stack engineer based in Poland. I build CRM systems, web applications and AI workflows for sales and operations teams.
+**AI & automation · Forward deployed engineering · Full stack**
 
-[Portfolio and case studies](https://bernecki.dev/) · [English version](https://bernecki.dev/en)
+I build AI-powered products, business automation systems and API integrations that solve real operational problems.
 
-## Selected projects
+[Portfolio](https://bernecki.dev/en) · [Engineering](https://github.com/ft4k696bk6-prog/engineering-notes) · [Experience](https://github.com/ft4k696bk6-prog/engineering-notes#experience) · [LinkedIn](https://www.linkedin.com/in/kacper-bernecki/) · [kacper@bernecki.dev](mailto:kacper@bernecki.dev)
 
-- **[Leasing calculator](https://github.com/ft4k696bk6-prog/kalkulator.leasingu-1)** — An interactive cost estimate for Polish businesses. Users can change the terms and review the assumptions before requesting a quote.
-- **[BerniNutri](https://github.com/ft4k696bk6-prog/berninutri-portfolio)** — A prototype that turns a meal photo into an estimated nutritional breakdown and stores the result locally.
-- **[Berni Rush](https://github.com/ft4k696bk6-prog/Berni-rush-demoo)** — A browser game prototype exploring 3D rendering, real-time input and persistent game state.
+## Selected work
 
-I work with TypeScript, React, Next.js, Node.js, Python and PostgreSQL.
+- **[B-AI](https://github.com/ft4k696bk6-prog/engineering-notes/blob/main/b-ai.md)** · I built a workflow that drafts replies for human review. [Try the simulation](https://bernecki.dev/en/case-studies/b-ai#demo).
+- **[StarCars](https://github.com/ft4k696bk6-prog/engineering-notes/blob/main/starcars.md)** · I designed the form to save a callback request before asking for vehicle details. Later steps update the same enquiry.
+- **[Cardevo](https://github.com/ft4k696bk6-prog/engineering-notes/blob/main/cardevo.md)** · I co-developed QR enrolment for Apple Wallet and Google Wallet, including a preview when a pass is unavailable.
+- **[B-CRM](https://github.com/ft4k696bk6-prog/engineering-notes/blob/main/b-crm.md) / [Re-Energy System](https://github.com/ft4k696bk6-prog/engineering-notes/blob/main/re-energy.md)** · I built and rolled out a CRM that tracks who owns each enquiry and what the team needs to prepare a quote.
+
+## Open source
+
+[**locale-drift**](https://github.com/ft4k696bk6-prog/locale-drift) catches outdated translations and broken placeholders in JSON catalogs. It grew out of work on [Bernecki.dev](https://github.com/ft4k696bk6-prog/engineering-notes/blob/main/portfolio.md).
+
+Merged contributions · [Windmill — Python client workspace selection](https://github.com/windmill-labs/windmill/pull/13073) · [Shopware — CMS image types](https://github.com/shopware/frontends/pull/2949)
+
+**Stack** · TypeScript, Python, Node.js, React, Next.js, PostgreSQL, REST APIs and webhooks.
+
+<details>
+<summary>Earlier web experiments</summary>
+
+[Leasing calculator](https://github.com/ft4k696bk6-prog/kalkulator.leasingu-1) · [BerniNutri — meal photo prototype](https://github.com/ft4k696bk6-prog/berninutri-portfolio) · [Berni Rush — browser-based 3D game](https://github.com/ft4k696bk6-prog/Berni-rush-demoo)
+
+</details>
